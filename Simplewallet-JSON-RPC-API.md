@@ -32,8 +32,8 @@ Input:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "IPBC Wallet API",
- 	"description": "Schema for transfer method in IPBC wallet",
+ 	"title": "BitTube Wallet API",
+ 	"description": "Schema for transfer method in BitTube wallet",
  	"type": "object", 
  	
  	"properties" : {
@@ -50,8 +50,8 @@ Output:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "IPBC Wallet API",
- 	"description": "Schema for transfer method in IPBC wallet",
+ 	"title": "BitTube Wallet API",
+ 	"description": "Schema for transfer method in BitTube wallet",
  	"type": "object",
  	
  	"properties" : {
@@ -69,7 +69,7 @@ Output:
 
 Transfer money to several destinations with specified fee, mixin ambiguity degree, and unlock time.
 
-Please note: fee param is a mandatory and should not be less than 0.0001 IPBC
+Please note: fee param is a mandatory and should not be less than 0.0001 BitTube
 
 URL:
 ```
@@ -79,8 +79,8 @@ Input:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "IPBC Wallet API",
- 	"description": "Schema for transfer method in IPBC wallet",
+ 	"title": "BitTube Wallet API",
+ 	"description": "Schema for transfer method in BitTube wallet",
  	"type": "object",
  	
  	"properties" : {
@@ -126,8 +126,8 @@ Output:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "IPBC Wallet API",
- 	"description": "Schema for transfer method in IPBC wallet",
+ 	"title": "BitTube Wallet API",
+ 	"description": "Schema for transfer method in BitTube wallet",
  	"type": "object",
  	
  	"properties" : {
@@ -149,8 +149,8 @@ Input:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "IPBC Wallet API",
- 	"description": "Schema for transfer method in IPBC wallet",
+ 	"title": "BitTube Wallet API",
+ 	"description": "Schema for transfer method in BitTube wallet",
  	"type": "object",
  	
  	"properties" : {
@@ -167,8 +167,8 @@ Output:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "IPBC Wallet API",
- 	"description": "Schema for transfer method in IPBC wallet",
+ 	"title": "BitTube Wallet API",
+ 	"description": "Schema for transfer method in BitTube wallet",
  	"type": "object",
  	
  	"properties" : {}
@@ -176,7 +176,7 @@ Output:
 ```
 ### get_payments ###
 
-Receives all the payments with a corresponding payment_id that were sent to the wallet. This method is used to get the BCN payments for the 3rd party services. As IPBC uses only one address to receive BCN deposits, a unique payment_id should be assigned and shown to each user. The method will return all the payments for this user.
+Receives all the payments with a corresponding payment_id that were sent to the wallet. This method is used to get the BCN payments for the 3rd party services. As BitTube uses only one address to receive BCN deposits, a unique payment_id should be assigned and shown to each user. The method will return all the payments for this user.
 
 URL:
 ```
@@ -186,8 +186,8 @@ Input:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "IPBC Wallet API",
- 	"description": "Schema for transfer method in IPBC wallet",
+ 	"title": "BitTube Wallet API",
+ 	"description": "Schema for transfer method in BitTube wallet",
  	"type": "object", 
  
  	"properties" : {
@@ -208,8 +208,8 @@ Output:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "IPBC Wallet API",
- 	"description": "Schema for transfer method in IPBC wallet",
+ 	"title": "BitTube Wallet API",
+ 	"description": "Schema for transfer method in BitTube wallet",
  	"type": "object",
  
  	"properties" : {
@@ -245,8 +245,8 @@ Input:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "IPBC Wallet API",
- 	"description": "Schema for transfer method in IPBC wallet",
+ 	"title": "BitTube Wallet API",
+ 	"description": "Schema for transfer method in BitTube wallet",
  	"type": "object",
  	
  	"properties" : {
@@ -263,8 +263,8 @@ Output:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "IPBC Wallet API",
- 	"description": "Schema for transfer method in IPBC wallet",
+ 	"title": "BitTube Wallet API",
+ 	"description": "Schema for transfer method in BitTube wallet",
  	"type": "object",
  
  	"properties" : {
@@ -318,8 +318,8 @@ Input:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "IPBC Wallet API",
- 	"description": "Schema for transfer method in IPBC wallet",
+ 	"title": "BitTube Wallet API",
+ 	"description": "Schema for transfer method in BitTube wallet",
  	"type": "object",
  	
  	"properties" : {
@@ -336,8 +336,8 @@ Output:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "IPBC Wallet API",
- 	"description": "Schema for transfer method in IPBC wallet",
+ 	"title": "BitTube Wallet API",
+ 	"description": "Schema for transfer method in BitTube wallet",
  	"type": "object",
  	
  	"properties" : {
@@ -359,8 +359,8 @@ Input:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "IPBC Wallet API",
- 	"description": "Schema for transfer method in IPBC wallet",
+ 	"title": "BitTube Wallet API",
+ 	"description": "Schema for transfer method in BitTube wallet",
  	"type": "object",
  	
  	"properties" : {
@@ -377,8 +377,8 @@ Output:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "IPBC Wallet API",
- 	"description": "Schema for transfer method in IPBC wallet",
+ 	"title": "BitTube Wallet API",
+ 	"description": "Schema for transfer method in BitTube wallet",
  	"type": "object",
  	
  	"properties" : {}
