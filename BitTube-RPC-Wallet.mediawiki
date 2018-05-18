@@ -2,7 +2,7 @@ BitTube RPC Wallet is a HTTP server which provides JSON 2.0 RPC interface for Bi
 
 == Building BitTube RPC Wallet ==
 
-To start integration process you should first build RPC Wallet from source code: https://github.com/ipbc-dev/ipbc
+To start integration process you should first build RPC Wallet from source code: https://github.com/ipbc-dev/bittube
 
 == Generate a new wallet ==
 
